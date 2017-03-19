@@ -33,7 +33,7 @@ mainloop()
 
 Most of your programs behaviour will be controlled through event handlers, these are instructions to call your code when specific events happen. You can see in the example above that when space is pressed the `move_sprite` function will be called.
 
-`when_key_pressed` works will letters, numbers and special keys such as the arrow keys. The function they call must accept one argument, `event`. Some examples:
+`when_key_pressed` works will letters, numbers and special keys such as the arrow keys. The function they call must take one parameter: `event`. Some examples:
 
 ```
 when_key_pressed('<space>', move_sprite) # Note space is all lowercase
@@ -49,7 +49,7 @@ Other event handlers for mouse events:
 * `when_mouse_motion`
 * `when_button2_clicked`
 
-The function you pass to these again takes one parameter: `event` and you can use this to determine the position of the mouse, e.g.:
+The function you pass to these again takes one parameter, `event`, and you can use this to determine the position of the mouse, e.g.:
 
 ```
 def drag(event):
@@ -57,3 +57,15 @@ def drag(event):
 
 when_button1_dragged(drag)
 ```
+
+## Forever
+
+You can repeatedly do something using the `forever` function, this calls a function you've defined periodically, according to the number of milliseconds you specify, e.g.:
+
+```
+forever(alien_follows_hero, 1000) # every second
+forever(check_if_won, 500) # every half-second
+forever(boulders_fall, 200) 
+```
+
+These functions you write for `forever` (e.g. `alien_follows_hero`) take no parameters.
