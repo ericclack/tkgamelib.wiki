@@ -1,4 +1,4 @@
 How To:
 
-* [[Getting started]]
+* [[Get started]]
 * [[Move a sprite]]
