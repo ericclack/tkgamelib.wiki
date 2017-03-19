@@ -1,3 +1,3 @@
 How To:
 
-* [[Get started]]
+* [[Getting started]]
