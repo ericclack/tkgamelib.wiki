@@ -1,6 +1,6 @@
 ## Essential elements of your program
 
-Every program you create must include at least these three actions to work properly:
+Every program you create must include at least three actions to work properly:
 
 1. Import the geekclub library -- and you probably need to adjust the `sys.path` so that your program can find the module.
 2. Create the canvas with `create_canvas()`
