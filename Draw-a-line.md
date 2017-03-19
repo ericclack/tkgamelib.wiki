@@ -11,3 +11,7 @@ for x in range(0, 500, 4):
 ```
 
 If you have no sprites or events in your program then you don't need to call `mainloop()`.
+
+There are lots of drawing methods on the canvas, find out more on these sites:
+* http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/canvas.html
+* http://effbot.org/tkinterbook/canvas.htm
