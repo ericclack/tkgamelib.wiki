@@ -13,15 +13,16 @@ def move_sprite(event):
     # Move right and down by 10 pixels
     sprite.move(10,10)
 
-def move_sprite_up(event):
-    sprite.move(0,-10)
+def move_sprite_to_middle(event):
+    sprite.move_to(CANVAS_WIDTH/2, CANVAS_HEIGHT/2)
 
-def move_sprite_right():
-    sprite.move(-1,0)
+def follow_mouse():
+    # Move 10 steps towards mouse
+    sprite.move_towards(mousex(), mousey(), 10)
 
 when_key_pressed('<space>', move_sprite)
-when_key_pressed('b', move_sprite_up)
-forever(move_sprite_right)
+when_key_pressed('m', move_sprite_to_middle)
+forever(follow_mouse)
 
 mainloop()
 ```
