@@ -1,6 +1,3 @@
-Getting started
-===============
-
 Every program you create must include at least these three actions to work properly:
 
 1. Import the geekclub library -- and you probably need to adjust the `sys.path` so that your program can find the module.
