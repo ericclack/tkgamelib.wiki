@@ -1,22 +1,23 @@
 Getting started
 ===============
 
-Every game you write must perform these three actions to work properly:
+Every program you create must include at least these three actions to work properly:
 
 1. Import the geekclub library -- and you probably need to adjust the `sys.path` so that your program can find the module.
 2. Create the canvas with `create_canvas()`
-3. Call to `mainloop()` at the end of your program.
+3. Call to `mainloop()` at the end of your program, to draw your sprites and process your events.
 
 Here's an example:
 
 ```
-# Import the library
+# 1, Import the library
 import sys; sys.path.append('..')
 from geekclub.pyscratch import *
 
-# Create the canvas  
+# 2, Create the canvas  
 create_canvas()
 
+# Your own program code here
 sprite = ImageSprite('my_images/face.gif')
 sprite.pen_down()
 
@@ -25,6 +26,6 @@ def move_sprite(event):
 
 when_key_pressed('<space>', move_sprite)
 
-# Finally, the main program loop
+# 3, Finally, the main program loop
 mainloop()
 ```
