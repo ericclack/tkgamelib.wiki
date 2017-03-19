@@ -1,3 +1,5 @@
+## Essential elements of your program
+
 Every program you create must include at least these three actions to work properly:
 
 1. Import the geekclub library -- and you probably need to adjust the `sys.path` so that your program can find the module.
@@ -25,4 +27,33 @@ when_key_pressed('<space>', move_sprite)
 
 # 3, Finally, the main program loop
 mainloop()
+```
+
+## Actions through events
+
+Most of your programs behaviour will be controlled through event handlers, these are instructions to call your code when specific events happen. You can see in the example above that when space is pressed the `move_sprite` function will be called.
+
+`when_key_pressed` works will letters, numbers and special keys such as the arrow keys. The function they call must accept one argument, `event`. Some examples:
+
+```
+when_key_pressed('<space>', move_sprite) # Note space is all lowercase
+when_key_pressed('<Left>', move_sprite)  # Note arrow key names are capitalised
+when_key_pressed('w', move_sprite)
+```
+
+Other event handlers for mouse events:
+
+* `when_button1_clicked`
+* `when_button1_dragged`
+* `when_mouse_enter` -- the mouse has entered the canvas window
+* `when_mouse_motion`
+* `when_button2_clicked`
+
+The function you pass to these again takes one parameter: `event` and you can use this to determine the position of the mouse, e.g.:
+
+```
+def drag(event):
+    sprite.move_to(event.x, event.y)
+
+when_button1_dragged(drag)
 ```
