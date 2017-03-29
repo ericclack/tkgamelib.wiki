@@ -11,3 +11,9 @@ def collect_gem():
   world.gems_left = world.gems_left -1
 ```
 
+You can also add variables to a sprite like this:
+
+```
+sprite = ImageSprite('my_images/face.gif')
+sprite.score = 0
+```
