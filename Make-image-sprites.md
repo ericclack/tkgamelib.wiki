@@ -7,6 +7,6 @@ Follow these steps:
 1. Save it as a GIF image to the folder `my_work/my_images`
 1. Load it into your game by creating an `ImageSprite`.
 
-Here's some example code for step 4 above:
+Here's some example code for step 4 above: [[Move a sprite]]
 
 
