@@ -1,4 +1,6 @@
-You move a sprite with methods `move`, `move_towards` or `move_to`. Call these either from event handler functions or from a `forever` function.
+## Moving by x and y
+
+You can move a sprite left/right and up/down with methods `move`, `move_towards` or `move_to`. Call these either from event handler functions or from a `forever` function. Here's an example that shows how:
 
 ```
 import sys; sys.path.append('..')
@@ -23,6 +25,35 @@ def follow_mouse():
 when_key_pressed('<space>', move_sprite)
 when_key_pressed('m', move_sprite_to_middle)
 forever(follow_mouse)
+
+mainloop()
+```
+
+## Turning and moving along a bearing
+
+You can turn your sprite left or right, and move forwards along an angle with methods `turn`, `turn_to` and `move_forward`. Here's an example:
+
+```
+import sys; sys.path.append('..')
+from geekclub.pyscratch import *
+  
+create_canvas()
+sprite = ImageSprite('images/face.gif')
+sprite.pen_down()
+sprite.turn_to(90)
+
+def move_sprite(event):
+    sprite.move_forward(5)
+    
+def turn_left(event):
+    sprite.turn(-5)
+
+def turn_right(event):
+    sprite.turn(5)
+        
+when_key_pressed('<space>', move_sprite)
+when_key_pressed('<Left>', turn_left)
+when_key_pressed('<Right>', turn_right)
 
 mainloop()
 ```
