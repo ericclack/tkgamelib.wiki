@@ -27,9 +27,9 @@ Add two event handlers:
 
 Add the code for these two events:
 
-In `thrust` you can change the sprite's speed_y (how fast it moves up and down)
+In `thrust` you can change the sprite's `speed_y` (how fast it moves up and down)
 
-In `fly` you can call sprite.move_with_speed, and decrease speed_y to simulate gravity.
+In `fly` call `sprite.move_with_speed()`, and decrease `speed_y` to simulate gravity.
 
 ### Now test
 
