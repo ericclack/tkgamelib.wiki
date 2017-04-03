@@ -1,0 +1,9 @@
+Take a look at the template in `my_work/new_game_template.py` to see the basic structure of a game. You can see this online here: https://github.com/ericclack/geekclub/blob/master/my_work/new-game-template.py
+
+In summary, you need to:
+
+1. Create sprites -- Find or draw your sprites and save them as GIFs to my_work/my_images
+2. Add game controls -- Decide how the user will control your sprites, e.g. with the mouse or keyboard?
+3. Write the control functions -- Move the sprites according to your game controls.
+
+Take a look at the other wiki pages to see what building blocks are available to use in your functions.
