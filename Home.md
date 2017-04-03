@@ -5,3 +5,4 @@ How To:
 * [[Draw a line]]
 * [[Use variables]]
 * [[Make image sprites]]
+* [[Ask the user for input]]
