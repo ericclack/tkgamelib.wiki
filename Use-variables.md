@@ -48,7 +48,7 @@ def follow_mouse():
     show_variable("Score", sprite.score)
 ```
 
-If you have multiple variables that you want to display use the function `show_variables`, this takes a list variables and displays them stacked in the top left of the screen. Watch out for all the brackets: you need to pass a list of (label, value) pairs.
+If you have multiple variables that you want to display use the function `show_variables`, this takes a list of variables and displays them stacked in the top left of the screen. Watch out for all the brackets: you need to pass a list of (label, value) pairs.
 
 ```
 def follow_mouse():
