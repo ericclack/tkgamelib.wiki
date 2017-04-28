@@ -11,4 +11,4 @@ STARS = []
 MAX_STARS = askinteger("Question", "How many stars?") or 100
 ```
 
-In this example if the user clicks Cancel then we use 100 for the STAR_FIELD.
+In this example if the user clicks Cancel then MAX_STARS is set to 100.
