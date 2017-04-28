@@ -1,4 +1,4 @@
-To create your own game take a look at the template in `my_work/new_game_template.py` to see the basic structure of your code. You can see this file online here: https://github.com/ericclack/geekclub/blob/master/my_work/new-game-template.py
+To create your own game first take a look at the template in `my_work/new_game_template.py` to see the basic structure of the code you will need to write. You can see this file online here: https://github.com/ericclack/geekclub/blob/master/my_work/new-game-template.py
 
 Follow these steps:
 
