@@ -1,6 +1,7 @@
 How To:
 
 * [[Get started]]
+* [[Program structure]]
 * [[Move a sprite]]
 * [[Draw a line]]
 * [[Use variables]]
