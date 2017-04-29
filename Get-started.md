@@ -1,4 +1,4 @@
-To start playing with the GeekClub library and writing your own games follow these steps:
+To start playing with the GeekClub library and write your own programs follow these steps:
 
 1. Download and install Python 3 from the official site: https://www.python.org/downloads/ -- Make sure you choose version 3.6 rather than the older version 2.7.
 2. Once installed, open up the integrated dev environment called IDLE and run this test command `print("Hello world!")`
