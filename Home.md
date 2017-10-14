@@ -6,6 +6,7 @@ How To:
 * [[Draw a line]]
 * [[Use variables]]
 * [[Make image sprites]]
+* [[Switch costumes]]
 * [[Ask the user for input]]
 * [[Create my own game]]
 
