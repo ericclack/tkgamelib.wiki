@@ -3,7 +3,7 @@ How To:
 * [[Get started]]
 * [[Program structure]]
 * [[Move a sprite]]
-* [[Draw a line]]
+* [[Draw a shape]]
 * [[Use variables]]
 * [[Make image sprites]]
 * [[Switch costumes]]
