@@ -20,7 +20,7 @@ create_canvas()
 sprite = ImageSprite('my_images/face.gif')
 sprite.pen_down()
 
-def move_sprite(event):
+def move_sprite():
     sprite.move(10,10)
 
 when_key_pressed('<space>', move_sprite)
@@ -33,7 +33,7 @@ mainloop()
 
 Most of your programs behaviour will be controlled through event handlers, these are instructions to call your code when specific events happen. You can see in the example above that when space is pressed the `move_sprite` function will be called.
 
-`when_key_pressed` works will letters, numbers and special keys such as the arrow keys. The function they call must take one parameter: `event`. Some examples:
+`when_key_pressed` works will letters, numbers and special keys such as the arrow keys. The function they call can take one parameter `event` which gives details about what happens. Some examples:
 
 ```
 when_key_pressed('<space>', move_sprite) # Note space is all lowercase
@@ -49,7 +49,7 @@ Other event handlers for mouse events:
 * `when_mouse_motion`
 * `when_button2_clicked`
 
-The function you pass to these again takes one parameter, `event`, and you can use this to determine the position of the mouse, e.g.:
+The function you pass to these again can one parameter, `event`, and you can use this to determine the position of the mouse, e.g.:
 
 ```
 def drag(event):
