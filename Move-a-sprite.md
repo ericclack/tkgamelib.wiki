@@ -11,11 +11,11 @@ create_canvas()
 sprite = ImageSprite('my_images/face.gif')
 sprite.pen_down()
 
-def move_sprite(event):
+def move_sprite():
     # Move right and down by 10 pixels
     sprite.move(10,10)
 
-def move_sprite_to_middle(event):
+def move_sprite_to_middle():
     sprite.move_to(CANVAS_WIDTH/2, CANVAS_HEIGHT/2)
 
 def follow_mouse():
