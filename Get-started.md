@@ -7,4 +7,4 @@ To start playing with the GeekClub library and write your own programs follow th
 5. Open one of the examples in IDLE -- you should now see the code
 6. Run it (Choose Run from the Run menu, or press F5) and explore.
 
-Next, take a look at [[Draw a shape]] or [[Program structure]] to learn more, or download and use the Cheat Sheet: https://github.com/ericclack/geekclub/raw/master/doc/pdf/cheat-sheet.pdf
+Next, take a look at [[Draw a shape]] see how the library works. Then take a look at [[Program structure]] to learn more, or download and use the Cheat Sheet: https://github.com/ericclack/geekclub/raw/master/doc/pdf/cheat-sheet.pdf
