@@ -1,4 +1,4 @@
-Use methods on the canvas to draw shapes, like this:
+You can draw lines, ovals, rectangles, text and more on the canvas like this:
 
 ```
 import sys; sys.path.append('..')
@@ -12,7 +12,7 @@ canvas().create_oval(80,20, 70,30)
 canvas().create_line(30,80, 70,80)
 ```
 
-Or use loops to make more interesting patterns:
+Or use loops to make more interesting, repeating patterns:
 
 ```
 import sys; sys.path.append('..')
@@ -22,6 +22,15 @@ create_canvas()
 
 for x in range(0, 500, 4):
     canvas().create_line(x,0, 500-x,500)
+```
+
+Add colour by specifying `fill`:
+
+```
+canvas().create_oval(0,0, 100,100, fill=random_colour())
+canvas().create_oval(20,20, 30,30, fill='#ffff00')
+canvas().create_oval(80,20, 70,30, fill=hsv_to_hex(.5,1,1))
+canvas().create_line(30,80, 70,80, fill='white')
 ```
 
 If you have no sprites or events in your program then you don't need to call `mainloop()`.
