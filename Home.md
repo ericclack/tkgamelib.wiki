@@ -1,9 +1,9 @@
 How To:
 
 * [[Get started]]
-* [[Program structure]]
-* [[Move a sprite]]
 * [[Draw a shape]]
+* [[Move a sprite]]
+* [[Program structure]]
 * [[Use variables]]
 * [[Make image sprites]]
 * [[Switch costumes]]
