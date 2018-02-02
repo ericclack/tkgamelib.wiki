@@ -49,7 +49,7 @@ Other event handlers for mouse events:
 * `when_mouse_motion`
 * `when_button2_clicked`
 
-The function you pass to these again can one parameter, `event`, and you can use this to determine the position of the mouse, e.g.:
+The function you pass to these `when_` functions can take one parameter, `event`, use this to determine the position of the mouse, e.g.:
 
 ```
 def drag(event):
