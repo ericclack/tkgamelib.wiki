@@ -1,3 +1,16 @@
+## Making a sprite
+
+First make your sprite using the ImageSprite class:
+
+```
+import sys; sys.path.append('..')
+from geekclub.pyscratch import *
+
+create_canvas()
+
+sprite = ImageSprite('my_images/face.gif')
+```
+
 ## Moving by x and y
 
 You can move a sprite left/right and up/down with methods `move`, `move_towards` or `move_to`. Call these either from event handler functions or from a `forever` function. Here's an example that shows how:
