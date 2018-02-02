@@ -1,3 +1,7 @@
+To run the code below first create a new file in IDLE and save it to the `geekclub/my_work` directory. Then enter the code you see below and run with F5.
+
+----
+
 You can draw lines, ovals, rectangles, text and more on the canvas like this:
 
 ```
