@@ -1,5 +1,3 @@
-# Customise End Game sequence
-
 If you call `end_game()` in your game, then you get a brief message on screen (with `banner`) and the game terminates and the canvas window is closed 2 seconds later.
 
 You can change this, so that your own end game sequence is played, or to add the option to restart.
