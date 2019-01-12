@@ -9,6 +9,7 @@ How To:
 * [[Switch costumes]]
 * [[Ask the user for input]]
 * [[Create my own game]]
+* Customise [[end game]]
 
 Tutorials:
 
