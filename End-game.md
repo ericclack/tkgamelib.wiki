@@ -2,7 +2,7 @@ If you call `end_game()` in your game, then you get a brief message on screen (w
 
 You can change this, so that your own end game sequence is played, or to add the option to restart.
 
-You can see a working example in [howto/end_game1.py](../../blob/master/howto/end_game1.py).
+You can see a working example in [howto/end_game1.py](../blob/master/howto/end_game1.py).
 
 In summary:
 
