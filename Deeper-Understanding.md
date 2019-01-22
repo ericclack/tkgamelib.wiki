@@ -1,8 +1,16 @@
 # First some Python things
 
+| Question | Answer | 
+| -------- | ------ |
+| What does this do? <br/>`a = 1+2` | That's easy, it sets a variable to the value of `1+2` which is `3`.
+| What about <br/>`a = add(1,2)`    | Errm, the same thing? |
+| Well what is `add`                | It's a *thing* that adds numbers? |
+| Actually it is whatever we want it to be! Let's *define* it: <br/>`def add(a,b): return a+b` | OK, I see it is a thing that adds numbers now. |
+| Yes, in Python these are called *functions*. 
 
 
 # Now what about GeekClub?
+
 
 
 # A bit more Python
