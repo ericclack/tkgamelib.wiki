@@ -11,6 +11,7 @@ How To:
 * [[Create my own game]]
 * Customise [[end game]]
 
-Tutorials:
+Tutorials / Learning:
 
 * [[Helicopter Game]]
+* [First 10 Challenges](doc/first_10_challenges.md)
