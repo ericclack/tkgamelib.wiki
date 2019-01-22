@@ -17,3 +17,4 @@ Tutorials / Learning:
 * [First 10 Challenges](../blob/master/doc/first_10_challenges.md) for the sample games
 * [Click The Face game](../blob/master/doc/tutorial_click_face.md)
 * [[Helicopter Game]]
+* [[Deeper Understanding]]
