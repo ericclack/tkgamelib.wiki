@@ -14,4 +14,4 @@ How To:
 Tutorials / Learning:
 
 * [[Helicopter Game]]
-* [First 10 Challenges](../doc/first_10_challenges.md)
+* [First 10 Challenges](master/doc/first_10_challenges.md)
