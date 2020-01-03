@@ -3,8 +3,7 @@
 First make your sprite using the ImageSprite class:
 
 ```
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 create_canvas()
 
@@ -16,8 +15,7 @@ sprite = ImageSprite('my_images/face.gif')
 You can move a sprite left/right and up/down with methods `move`, `move_towards` or `move_to`. Call these either from event handler functions or from a `forever` function. Here's an example that shows how:
 
 ```
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 create_canvas()
 
@@ -47,8 +45,7 @@ mainloop()
 You can turn your sprite left or right, and move forwards along an angle with methods `turn`, `turn_to` and `move_forward`. Here's an example:
 
 ```
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
   
 create_canvas()
 sprite = ImageSprite('images/face.gif')

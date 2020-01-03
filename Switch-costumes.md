@@ -1,9 +1,7 @@
 A sprite can have multiple costumes and you can switch between them - see the example `
 
 ```
-import sys
-sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 create_canvas()
 

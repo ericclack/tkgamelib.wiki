@@ -2,7 +2,7 @@
 
 Every program you create must include at least three actions to work properly:
 
-1. Import the geekclub library -- and you probably need to adjust the `sys.path` so that your program can find the module.
+1. Import the packages -- to load in the tkgamelib modules
 2. Create the canvas with `create_canvas()`
 3. Call to `mainloop()` at the end of your program, to draw your sprites and process your events.
 
@@ -10,8 +10,7 @@ Here's an example:
 
 ```
 # 1, Import the library
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 # 2, Create the canvas  
 create_canvas()

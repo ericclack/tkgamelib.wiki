@@ -2,7 +2,7 @@ To start playing with TKGameLib and write your own programs follow these steps:
 
 1. Download and install Python 3 from the official site: https://www.python.org/downloads/ -- Make sure you choose version 3.6 rather than the older version 2.7.
 2. Once installed, open up the integrated dev environment called IDLE and run this test command `print("Hello world!")`
-3. Download TKGameLib from github using this link: https://github.com/ericclack/geekclub/archive/master.zip -- or search the web for `github tkgamelib` and find the ZIP file under the 'Clone or Download' green button.
+3. Download TKGameLib from github using this link: https://github.com/ericclack/tkgamelib/archive/master.zip -- or search the web for `github tkgamelib` and find the ZIP file under the 'Clone or Download' green button.
 4. Extract all the files from the ZIP file to your Desktop
 5. Open one of the examples in IDLE -- you should now see the code
 6. Run it (Choose Run from the Run menu, or press F5) and explore.

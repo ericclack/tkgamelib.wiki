@@ -9,9 +9,9 @@
 | Yes, in Python these are called *functions*. | So I can create my own *functions*? |
 | Yes, absolutely. Creating functions makes your code shorter and easier to read. But also it means we can *delay execution* | Delay *what*?! |
 
-## Now in GeekClub
+## Now in TKGameLib
 
-Let's have a look at some of the code in an example. Open up `examples/catch1.py` in IDLE https://github.com/ericclack/geekclub/blob/master/examples/catch1.py
+Let's have a look at some of the code in an example. Open up `examples/catch1.py` in IDLE https://github.com/ericclack/tkgamelib/blob/master/examples/catch1.py
 
 | Question | Answer | 
 | -------- | ------ |
