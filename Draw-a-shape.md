@@ -1,12 +1,11 @@
-To run the code below first create a new file in IDLE and save it to the `geekclub/my_work` directory. Then enter the code you see below and run with F5.
+To run the code below first create a new file in IDLE and save it to the `my_work` directory. Then enter the code you see below and run with F5.
 
 ----
 
 You can draw lines, ovals, rectangles, text and more on the canvas like this:
 
 ```
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 create_canvas()
 
@@ -19,8 +18,7 @@ canvas().create_line(30,80, 70,80)
 Or use loops to make more interesting, repeating patterns:
 
 ```
-import sys; sys.path.append('..')
-from geekclub.pyscratch import *
+from packages import *
 
 create_canvas()
 
