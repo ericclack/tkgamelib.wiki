@@ -31,7 +31,7 @@ def move_sprite_to_middle():
 
 def follow_mouse():
     # Move 10 steps towards mouse
-    sprite.move_towards(mousex(), mousey(), 10)
+    sprite.move_towards(mouse_pos(), 10)
 
 when_key_pressed('<space>', move_sprite)
 when_key_pressed('m', move_sprite_to_middle)
