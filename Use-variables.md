@@ -44,7 +44,7 @@ Better to use the `show_variable` function to display the variable on the canvas
 
 ```
 def follow_mouse():
-    sprite.move_towards(mousex(), mousey(), 10)
+    sprite.move_towards(mouse_pos(), 10)
     show_variable("Score", sprite.score)
 ```
 
@@ -52,7 +52,7 @@ If you have multiple variables that you want to display use the function `show_v
 
 ```
 def follow_mouse():
-    sprite.move_towards(mousex(), mousey(), 10)
+    sprite.move_towards(mouse_pos(), 10)
     show_variables([
         ("Score", sprite.score),
         ("Gems left", len(gems))
